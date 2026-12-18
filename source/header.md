@@ -2,7 +2,7 @@
 
 Asset: `assets/showcase-header.png`. Generated with the built-in image generation tool on 18 December 2026, using the approved typography mockup as a reference. The header is an image so the lettering displays consistently despite GitHub's native README font restrictions. Its alternative text preserves the title and tagline for screen readers.
 
-The wording is **9 featured projects from 140+ personal projects**, as Brian requested. It distinguishes the selected showcase from his wider collection. The nine-card gallery is being prepared as a separate design proposal; native pinned repositories remain unchanged.
+The wording is **9 featured projects from 140+ personal projects**, as Brian requested. It distinguishes the selected showcase from his wider collection. The approved nine-card gallery combines six original project pages with three public product showcases for private code; native pinned repositories remain unchanged.
 
 ## Final generation prompt
 

@@ -1,25 +1,44 @@
 # Gallery artwork source
 
-The profile README uses six linked PNG covers so the complete card remains clickable after GitHub sanitizes Markdown/HTML. All covers are 900 × 630 pixels and retain their project name and Open page affordance in the image. Alt text repeats the repository name and link purpose. The README uses inline linked covers: three columns fit the desktop profile, while narrow screens wrap the cards into a readable single column.
+The profile README presents **9 featured projects from 140+ personal projects**. Nine complete linked PNG covers preserve their project names, Open page affordance and **By Brian Lukonsolo** credit after GitHub sanitizes Markdown/HTML. The new three product showcases also carry **Private code** stamps. Native pinned repositories remain separately managed by GitHub and keep their existing order.
 
-`gallery.html` and `gallery.css` are the editable artwork. Open the HTML locally for the three-column gallery preview. `render.mjs` uses Node.js and Playwright to regenerate `assets/*.png` and `gallery-preview.png`. Install Playwright in the working environment and run:
+The README uses inline linked images at 260px wide. Three columns fit the desktop profile; narrow screens wrap into one readable column. The complete cover is clickable, and alternative text repeats the project name and link purpose. The existing Art Deco header remains unchanged; its wording and generation prompt are documented in `header.md`.
+
+## Editable source and rendering
+
+`gallery.html` and `gallery.css` reproduce the approved nine-card artwork. `render.mjs` writes a complete preview plus high-resolution `assets/gallery-*.png` covers. The approved covers are approximately 900px wide; fractional browser coordinates can add a few pixels to an individual export.
+
+Install Playwright in the working environment and run:
 
 ```sh
 node source/render.mjs
 ```
 
-If Playwright is installed elsewhere, `PLAYWRIGHT_MODULE` can point to its JavaScript module URL. No remote service or generated screenshot is used as project functionality: the covers combine existing project artwork with conceptual diagrams.
+When Playwright is installed elsewhere, `PLAYWRIGHT_MODULE` can point to its JavaScript module URL. Rendering uses local files only, with no CDN or remote browser service. Existing cover files and original brand assets remain available as references; the README uses the new `gallery-*` filenames so prior artwork is preserved.
 
-Existing artwork copied into `assets/source/`:
+## Artwork provenance
 
-- `caesar.svg`: CaesarShiftCipher_v1.0.0_2019, `docs/images/logo.svg`.
-- `sobek.webp`: Sobek_II, original Java app medallion (also in `docs/site/medallion.webp`).
-- `lua.svg`: lua-blockchain, `docs/site/logo.svg`.
-- `neural.svg`: SingleLayerNeuralNetwork, the live site’s `docs/web/img/logo.svg`.
-- `neural-site-cover.svg`: the live site’s original `docs/web/img/cover-art.svg`, used directly with its navy/blue palette.
-- `human.webp`: Human-Body-Injury-Generator, `assets/logo.webp`; the cover crops its existing skull illustration.
-- `mcp.svg`: mcp-server-examples, `docs/site/logo.svg`.
+The first six approved covers retain their original artwork and diagrams, with the common author credit added:
 
-The neural-network cover uses the exact illustration and logo from the live site, with no replacement purple artwork. Candlesticks, block links, pulse traces and protocol connections are decorative concept art, not application screenshots or claimed measurement results. The native pinned repositories are managed separately by GitHub and are not modified by this README.
+- Caesar Shift: original `assets/caesar.png`; the editable project mark is `assets/source/caesar.svg` from the project's `docs/images/logo.svg`.
+- Human Body Injury Generator: original `assets/human.png`; `assets/source/human.webp` retains the project's skull artwork.
+- Sobek II: original `assets/sobek.png`; `assets/source/sobek.webp` is the original Java application's medallion.
+- Single Layer Neural Network: original `assets/neural.png`; `assets/source/neural.svg` and `neural-site-cover.svg` are the live site's actual logo and network illustration.
+- MCP examples: original `assets/mcp.png`; `assets/source/mcp.svg` is the project's mark.
+- Lua blockchain: original `assets/lua.png`; `assets/source/lua.svg` is the project's mark.
 
-Gallery order: top row Caesar Shift, Human Body Injury Generator, Sobek II; bottom row Single Layer Neural Network, MCP examples, Lua blockchain. The README image query version refreshes GitHub’s image cache when cover artwork changes.
+The third row uses approved public-facing brand artwork:
+
+- Legal Contract Highlighter: `assets/source/lch-logo.png`, a new AI-generated Art Deco document/annotation and gold serif mark.
+- BOTIS: `assets/source/botis-emblem.png`, the existing project emblem supplied for the approved showcase.
+- Tank Crewman V1: `assets/source/tank-crewman-v1-logo.png`, the new AI-generated armour/aircraft logo with **Operational Warfare Simulator** positioning.
+
+Public design briefs for the new logos are recorded in `branding.md`. These are brand illustrations, not application screenshots, gameplay captures or measured results. The source directory includes no private application code, configuration, implementation diagrams or customer records.
+
+## Gallery order and canonical links
+
+1. Caesar Shift · Human Body Injury Generator · Sobek II.
+2. Single Layer Neural Network · MCP examples · Lua blockchain.
+3. Legal Contract Highlighter · BOTIS · Tank Crewman V1.
+
+The first six canonical Pages addresses retain their exact repository names. The three private-code product pages use the consistent public showcase addresses `legal-contract-highlighter-showcase/`, `botis-showcase/` and `tank-crewman-v1-showcase/` beneath `https://brianlukonsolo.github.io/`.
