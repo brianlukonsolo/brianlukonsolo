@@ -2,7 +2,7 @@
 
 The profile README presents **9 featured projects from 140+ personal projects**. Nine complete linked PNG covers preserve their project names, Open page affordance and **By Brian Lukonsolo** credit after GitHub sanitizes Markdown/HTML. The new three product showcases also carry **Private code** stamps. Native pinned repositories remain separately managed by GitHub and keep their existing order.
 
-The README uses inline linked images at 260px wide. Three columns fit the desktop profile; narrow screens wrap into one readable column. The complete cover is clickable, and alternative text repeats the project name and link purpose. The existing Art Deco header remains unchanged; its wording and generation prompt are documented in `header.md`.
+The README uses inline linked images at 260px wide. Three columns fit the desktop profile; narrow screens wrap into one readable column. The complete cover is clickable, and alternative text repeats the project name and link purpose. The Art Deco header uses a compact export with 14.9% less height; its wording and generation/edit notes are documented in `header.md`.
 
 ## Editable source and rendering
 
@@ -13,6 +13,8 @@ Install Playwright in the working environment and run:
 ```sh
 node source/render.mjs
 ```
+
+To update only the three private-code showcase covers and retain the other six image files byte-for-byte, run `node source/render.mjs legal botis tank`. Their **Private code** stamps use bold high-contrast lettering sized to remain legible when displayed at 260px wide.
 
 When Playwright is installed elsewhere, `PLAYWRIGHT_MODULE` can point to its JavaScript module URL. Rendering uses local files only, with no CDN or remote browser service. Existing cover files and original brand assets remain available as references; the README uses the new `gallery-*` filenames so prior artwork is preserved.
 
