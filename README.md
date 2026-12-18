@@ -1,4 +1,4 @@
-<h1 align="center"><img src="assets/showcase-header-compact.png?v=4" width="900" alt="Explore my projects — 9 featured projects from 140+ personal projects. Explore the live showcases and the source repositories below."></h1>
+<h1 align="center"><img src="assets/showcase-header-twelve.png?v=1" width="900" alt="Explore my projects — 12 featured projects from 140+ personal projects. Explore the live showcases and the source repositories below."></h1>
 
 <p align="center">
 <a href="https://brianlukonsolo.github.io/CaesarShiftCipher_v1.0.0_2019/"><img src="assets/gallery-caesar.png" width="260" alt="CaesarShiftCipher_v1.0.0_2019 — Open page"></a>
@@ -10,4 +10,7 @@
 <a href="https://brianlukonsolo.github.io/legal-contract-highlighter-showcase/"><img src="assets/gallery-legal.png?v=2" width="260" alt="Legal Contract Highlighter — Private code — Open showcase"></a>
 <a href="https://brianlukonsolo.github.io/botis-showcase/"><img src="assets/gallery-botis.png?v=2" width="260" alt="BOTIS — Private code — Open showcase"></a>
 <a href="https://brianlukonsolo.github.io/tank-crewman-v1-showcase/"><img src="assets/gallery-tank.png?v=2" width="260" alt="Tank Crewman V1 — Operational Warfare Simulator — Private code — Open showcase"></a>
+<a href="https://brianlukonsolo.github.io/hivequeen-showcase/"><img src="assets/gallery-hivequeen.png?v=1" width="260" alt="HiveQueen — Private code — Open showcase"></a>
+<a href="https://brianlukonsolo.github.io/hotel-resort-sla-engine-showcase/"><img src="assets/gallery-hotel.png?v=1" width="260" alt="Hotel Resort SLA Engine — Private code — Open showcase"></a>
+<a href="https://brianlukonsolo.github.io/Kong_plugins_builder/"><img src="assets/gallery-kong.png?v=1" width="260" alt="Kong Plugins Builder — Open page"></a>
 </p>

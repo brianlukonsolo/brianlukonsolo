@@ -2,3 +2,8 @@
 
 /* Legible private-source stamps at the profile’s 260px display width. */
 .code-stamp{font:700 17px/1.2 Consolas,monospace;letter-spacing:.06em;padding:8px 10px;border-width:2px;top:12px;right:12px}
+
+/* Final gallery row: approved artwork, full frames, gallery-only credits. */
+.hivequeen-card .cover-art{background:#030305}.hotel-card .cover-art{background:#00091f}.kong-card .cover-art{background:#070d14}.hivequeen-card .cover-art img,.hotel-card .cover-art img,.kong-card .cover-art img{width:100%;height:100%;object-fit:contain;filter:none}
+
+.hivequeen-card .code-stamp{background:#0a080aff;color:#f6c7cd;border-color:#b72b40}.hotel-card .code-stamp{background:#00091fff;color:#f4e7c9;border-color:#d8cba9}
