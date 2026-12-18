@@ -15,8 +15,11 @@ Existing artwork copied into `assets/source/`:
 - `caesar.svg`: CaesarShiftCipher_v1.0.0_2019, `docs/images/logo.svg`.
 - `sobek.webp`: Sobek_II, original Java app medallion (also in `docs/site/medallion.webp`).
 - `lua.svg`: lua-blockchain, `docs/site/logo.svg`.
-- `neural.svg`: SingleLayerNeuralNetwork, `assets/logo.svg`.
+- `neural.svg`: SingleLayerNeuralNetwork, the live site’s `docs/web/img/logo.svg`.
+- `neural-site-cover.svg`: the live site’s original `docs/web/img/cover-art.svg`, used directly with its navy/blue palette.
 - `human.webp`: Human-Body-Injury-Generator, `assets/logo.webp`; the cover crops its existing skull illustration.
 - `mcp.svg`: mcp-server-examples, `docs/site/logo.svg`.
 
-The network diagram is an illustrative 2–2–2 arrangement matching the Java project's documented structure. Candlesticks, block links, pulse traces and protocol connections are decorative concept art, not application screenshots or claimed measurement results. The native pinned repositories are managed separately by GitHub and are not modified by this README.
+The neural-network cover uses the exact illustration and logo from the live site, with no replacement purple artwork. Candlesticks, block links, pulse traces and protocol connections are decorative concept art, not application screenshots or claimed measurement results. The native pinned repositories are managed separately by GitHub and are not modified by this README.
+
+Gallery order: top row Caesar Shift, Human Body Injury Generator, Sobek II; bottom row Single Layer Neural Network, MCP examples, Lua blockchain. The README image query version refreshes GitHub’s image cache when cover artwork changes.
