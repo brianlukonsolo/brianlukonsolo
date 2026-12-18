@@ -13,5 +13,5 @@
 <a href="https://brianlukonsolo.github.io/hivequeen-showcase/"><img src="assets/gallery-hivequeen.png?v=1" width="260" alt="HiveQueen — Private code — Open showcase"></a>
 <a href="https://brianlukonsolo.github.io/hotel-resort-sla-engine-showcase/"><img src="assets/gallery-hotel.png?v=1" width="260" alt="Hotel Resort SLA Engine — Private code — Open showcase"></a>
 <a href="https://brianlukonsolo.github.io/Kong_plugins_builder/"><img src="assets/gallery-kong.png?v=1" width="260" alt="Kong Plugins Builder — Open page"></a>
-<a href="https://brianlukonsolo.github.io/ai-discussion-engine-showcase/"><img src="assets/gallery-discussion.png?v=1" width="260" alt="AI Discussion Engine — Private code — Open showcase"></a>
+<a href="https://brianlukonsolo.github.io/ai-discussion-engine-showcase/"><img src="assets/gallery-discussion.png?v=2" width="260" alt="AI Discussion Engine — Private code — Open showcase"></a>
 </p>
