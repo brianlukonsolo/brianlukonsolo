@@ -1,4 +1,4 @@
-<h1 align="center"><img src="assets/showcase-header.png" width="900" alt="Explore my projects — Nine personal projects. Open a live page to explore the work, then find the source repositories in the pinned section below."></h1>
+<h1 align="center"><img src="assets/showcase-header.png?v=3" width="900" alt="Explore my projects — 9 featured projects from 140+ personal projects. Explore the live showcases and the source repositories below."></h1>
 
 <p align="center">
 <a href="https://brianlukonsolo.github.io/CaesarShiftCipher_v1.0.0_2019/"><img src="assets/caesar.png?v=2" width="260" alt="CaesarShiftCipher_v1.0.0_2019 — Open page"></a>
