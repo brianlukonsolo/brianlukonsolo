@@ -1,6 +1,6 @@
 # Gallery artwork source
 
-The profile README uses six linked PNG covers so the complete card remains clickable after GitHub sanitizes Markdown/HTML. All covers are 900 × 630 pixels and retain their project name and Open page affordance in the image. Alt text repeats the repository name and link purpose.
+The profile README uses six linked PNG covers so the complete card remains clickable after GitHub sanitizes Markdown/HTML. All covers are 900 × 630 pixels and retain their project name and Open page affordance in the image. Alt text repeats the repository name and link purpose. The README uses inline linked covers: three columns fit the desktop profile, while narrow screens wrap the cards into a readable single column.
 
 `gallery.html` and `gallery.css` are the editable artwork. Open the HTML locally for the three-column gallery preview. `render.mjs` uses Node.js and Playwright to regenerate `assets/*.png` and `gallery-preview.png`. Install Playwright in the working environment and run:
 
