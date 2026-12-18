@@ -7,3 +7,6 @@
 .hivequeen-card .cover-art{background:#030305}.hotel-card .cover-art{background:#00091f}.kong-card .cover-art{background:#070d14}.hivequeen-card .cover-art img,.hotel-card .cover-art img,.kong-card .cover-art img{width:100%;height:100%;object-fit:contain;filter:none}
 
 .hivequeen-card .code-stamp{background:#0a080aff;color:#f6c7cd;border-color:#b72b40}.hotel-card .code-stamp{background:#00091fff;color:#f4e7c9;border-color:#d8cba9}
+
+/* Project thirteen: approved original identity. */
+.discussion-card .cover-art{background:#03141c}.discussion-card .cover-art img{width:100%;height:100%;object-fit:contain;filter:none}@media(min-width:801px){.discussion-card{grid-column:2}}
