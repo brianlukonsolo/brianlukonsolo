@@ -1,4 +1,4 @@
-<h1 align="center"><img src="assets/showcase-header-thirteen.png?v=1" width="900" alt="Explore my projects — 13 featured projects from 140+ personal projects. Explore the live showcases and the source repositories below."></h1>
+<h1 align="center"><img src="assets/showcase-header-fourteen.png?v=1" width="900" height="255" alt="Explore my projects — 14 featured projects from 140+ personal projects. Explore the live showcases and the source repositories below."></h1>
 
 <p align="center">
 <a href="https://brianlukonsolo.github.io/CaesarShiftCipher_v1.0.0_2019/"><img src="assets/gallery-caesar.png" width="260" alt="CaesarShiftCipher_v1.0.0_2019 — Open page"></a>
@@ -14,4 +14,5 @@
 <a href="https://brianlukonsolo.github.io/hotel-resort-sla-engine-showcase/"><img src="assets/gallery-hotel.png?v=1" width="260" alt="Hotel Resort SLA Engine — Private code — Open showcase"></a>
 <a href="https://brianlukonsolo.github.io/Kong_plugins_builder/"><img src="assets/gallery-kong.png?v=1" width="260" alt="Kong Plugins Builder — Open page"></a>
 <a href="https://brianlukonsolo.github.io/ai-discussion-engine-showcase/"><img src="assets/gallery-discussion.png?v=2" width="260" alt="AI Discussion Engine — Private code — Open showcase"></a>
+<a href="https://brianlukonsolo.github.io/Mad-Scientists-Model-Factory/"><img src="assets/gallery-factory.png?v=1" width="260" alt="Mad Scientist’s Model Factory — Open page"></a>
 </p>
