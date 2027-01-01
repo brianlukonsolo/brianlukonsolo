@@ -39,12 +39,12 @@ Public design briefs for the new logos are recorded in `branding.md`. These are 
 
 ## Gallery order and canonical links
 
-1. Caesar Shift · Human Body Injury Generator · Sobek II.
+1. Human Body Injury Generator · MCbrian 01 · Sobek II.
 2. MCP examples · My First Robot · Single Layer Neural Network.
 3. Legal Contract Highlighter · BOTIS · Tank Crewman V1.
-4. HiveQueen · Hotel Resort SLA Engine · Kong Plugins Builder.
+4. HiveQueen · Hotel Resort SLA Engine · Caesar Shift.
 5. AI Discussion Engine · Mad Scientist’s Model Factory · Lua blockchain.
-6. MCbrian 01.
+6. Kong Plugins Builder.
 
 The first six canonical Pages addresses retain their exact repository names. The three private-code product pages use the consistent public showcase addresses `legal-contract-highlighter-showcase/`, `botis-showcase/` and `tank-crewman-v1-showcase/` beneath `https://brianlukonsolo.github.io/`.
 
@@ -56,4 +56,4 @@ Run `node source/render-robot.mjs` for the static card. To regenerate both cards
 
 ## MCbrian 01
 
-The drone card uses an eight-second studio orbit with a still frame for reduced motion. Run `node source/render-robot.mjs /path/to/frames 400 drone` to render it from 400 full-size frames.
+The centre card in the first row opens [MCbrian 01](https://brianlukonsolo.github.io/MCbrian-01/). It uses an eight-second studio orbit with a still frame for reduced motion. Run `node source/render-robot.mjs /path/to/frames 400 drone` to render it from 400 full-size frames.
