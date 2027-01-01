@@ -1,4 +1,4 @@
-<h1 align="center"><img src="assets/showcase-header-fifteen.png?v=1" width="900" height="255" alt="Explore my projects — 15 featured projects from 140+ personal projects. Explore the live showcases and the source repositories below."></h1>
+<h1 align="center"><img src="assets/showcase-header-sixteen.png?v=1" width="900" height="255" alt="Explore my projects — 16 featured projects from 140+ personal projects. Explore the live showcases and the source repositories below."></h1>
 
 <p align="center">
 <a href="https://brianlukonsolo.github.io/CaesarShiftCipher_v1.0.0_2019/"><img src="assets/gallery-caesar.png" width="260" alt="CaesarShiftCipher_v1.0.0_2019 — Open page"></a>
@@ -16,4 +16,5 @@
 <a href="https://brianlukonsolo.github.io/ai-discussion-engine-showcase/"><img src="assets/gallery-discussion.png?v=2" width="260" alt="AI Discussion Engine — Private code — Open showcase"></a>
 <a href="https://brianlukonsolo.github.io/Mad-Scientists-Model-Factory/"><img src="assets/gallery-factory.png?v=2" width="260" alt="Mad Scientist’s Model Factory — Open page"></a>
 <a href="https://brianlukonsolo.github.io/lua-blockchain/"><img src="assets/gallery-lua.png" width="260" alt="lua-blockchain — Open page"></a>
+<a href="https://brianlukonsolo.github.io/MCbrian-01/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/gallery-drone.png"><img src="assets/gallery-drone.gif" width="260" alt="MCbrian 01 — Open the interactive 3D drone showcase"></picture></a>
 </p>

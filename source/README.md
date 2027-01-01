@@ -1,12 +1,12 @@
 # Gallery artwork source
 
-The profile README presents **15 featured projects from 140+ personal projects**. The current banner is `assets/showcase-header-fifteen.png`. The original nine linked covers preserve their project names, Open page affordance and **By Brian Lukonsolo** credit after GitHub sanitizes Markdown/HTML. The new three product showcases also carry **Private code** stamps. Native pinned repositories remain separately managed by GitHub and keep their existing order.
+The profile README presents **16 featured projects from 140+ personal projects**. The current banner is `assets/showcase-header-sixteen.png`. The original nine linked covers preserve their project names, Open page affordance and **By Brian Lukonsolo** credit after GitHub sanitizes Markdown/HTML. The new three product showcases also carry **Private code** stamps. Native pinned repositories remain separately managed by GitHub and keep their existing order.
 
 The README uses inline linked images at 260px wide. Three columns fit the desktop profile; narrow screens wrap into one readable column. The complete cover is clickable, and alternative text repeats the project name and link purpose. The Art Deco header uses a compact export with 14.9% less height; its wording and generation/edit notes are documented in `header.md`.
 
 ## Editable source and rendering
 
-`gallery.html` and `gallery.css` include all fifteen projects. `render.mjs` writes a complete preview plus high-resolution `assets/gallery-*.png` covers. The approved covers are approximately 900px wide; fractional browser coordinates can add a few pixels to an individual export.
+`gallery.html` and `gallery.css` include all sixteen projects. `render.mjs` writes a complete preview plus high-resolution `assets/gallery-*.png` covers. The approved covers are approximately 900px wide; fractional browser coordinates can add a few pixels to an individual export.
 
 Install Playwright in the working environment and run:
 
@@ -44,6 +44,7 @@ Public design briefs for the new logos are recorded in `branding.md`. These are 
 3. Legal Contract Highlighter · BOTIS · Tank Crewman V1.
 4. HiveQueen · Hotel Resort SLA Engine · Kong Plugins Builder.
 5. AI Discussion Engine · Mad Scientist’s Model Factory · Lua blockchain.
+6. MCbrian 01.
 
 The first six canonical Pages addresses retain their exact repository names. The three private-code product pages use the consistent public showcase addresses `legal-contract-highlighter-showcase/`, `botis-showcase/` and `tank-crewman-v1-showcase/` beneath `https://brianlukonsolo.github.io/`.
 
@@ -52,3 +53,7 @@ The first six canonical Pages addresses retain their exact repository names. The
 The centre card in the second row opens [My First Robot](https://brianlukonsolo.github.io/My-First-Robot/). It shows an eight-second orbit around the reconstructed 2013 robot. The title and credit stay still. The logo card is available for readers who prefer reduced motion.
 
 Run `node source/render-robot.mjs` for the static card. To regenerate both cards, also pass the directory containing the 400 numbered PNG frames from the 50 fps studio render. The script needs Playwright with Chromium and FFmpeg.
+
+## MCbrian 01
+
+The drone card uses an eight-second studio orbit with a still frame for reduced motion. Run `node source/render-robot.mjs /path/to/frames 400 drone` to render it from 400 full-size frames.
