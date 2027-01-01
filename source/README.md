@@ -40,15 +40,15 @@ Public design briefs for the new logos are recorded in `branding.md`. These are 
 ## Gallery order and canonical links
 
 1. Caesar Shift · Human Body Injury Generator · Sobek II.
-2. Single Layer Neural Network · MCP examples · Lua blockchain.
+2. MCP examples · My First Robot · Single Layer Neural Network.
 3. Legal Contract Highlighter · BOTIS · Tank Crewman V1.
 4. HiveQueen · Hotel Resort SLA Engine · Kong Plugins Builder.
-5. AI Discussion Engine · Mad Scientist’s Model Factory · My First Robot.
+5. AI Discussion Engine · Mad Scientist’s Model Factory · Lua blockchain.
 
 The first six canonical Pages addresses retain their exact repository names. The three private-code product pages use the consistent public showcase addresses `legal-contract-highlighter-showcase/`, `botis-showcase/` and `tank-crewman-v1-showcase/` beneath `https://brianlukonsolo.github.io/`.
 
 ## My First Robot
 
-The fifteenth card opens [My First Robot](https://brianlukonsolo.github.io/My-First-Robot/). It shows an eight-second orbit around the reconstructed 2013 robot. The title and credit stay still. The logo card is available for readers who prefer reduced motion.
+The centre card in the second row opens [My First Robot](https://brianlukonsolo.github.io/My-First-Robot/). It shows an eight-second orbit around the reconstructed 2013 robot. The title and credit stay still. The logo card is available for readers who prefer reduced motion.
 
 Run `node source/render-robot.mjs` for the static card. To regenerate both cards, also pass the directory containing the 400 numbered PNG frames from the 50 fps studio render. The script needs Playwright with Chromium and FFmpeg.
